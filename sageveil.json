@@ -1,22 +1,22 @@
 {
   "dark": {
-    "backgroundColor": "#101310",
+    "backgroundColor": "#0F120F",
     "colorPaletteOverrides": [
-      "#101310",
+      "#0F120F",
       "#9A6B6B",
-      "#959C70",
-      "#A69966",
+      "#90976B",
+      "#A09360",
       "#8A8493",
       "#876f7f",
-      "#7F9476",
+      "#7C9173",
       "#A8AFA6",
       "#262F26",
       "#B08585",
-      "#9C9F7F",
-      "#C6B67E",
+      "#959878",
+      "#BCAE76",
       "#A39DAC",
       "#947e8d",
-      "#9AAB90",
+      "#94A58A",
       "#c3cdc0"
     ],
     "foregroundColor": "#c3cdc0"
@@ -24,24 +24,24 @@
   "light": {
     "backgroundColor": "#c3cdc0",
     "colorPaletteOverrides": [
-      "#101310",
+      "#0F120F",
       "#9A6B6B",
-      "#959C70",
-      "#A69966",
+      "#90976B",
+      "#A09360",
       "#8A8493",
       "#876f7f",
-      "#7F9476",
+      "#7C9173",
       "#A8AFA6",
       "#c3cdc0",
       "#B08585",
-      "#9C9F7F",
-      "#C6B67E",
+      "#959878",
+      "#BCAE76",
       "#A39DAC",
       "#947e8d",
-      "#9AAB90",
-      "#101310"
+      "#94A58A",
+      "#0F120F"
     ],
-    "foregroundColor": "#101310"
+    "foregroundColor": "#0F120F"
   },
   "version": 1
 }
